@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "The reference for this software is the published paper in preferred-citation."
+type: software
+title: "Distributed and Secure Kernel-Based Quantum Machine Learning"
+abstract: >-
+  Distributed and Secure Kernel-Based Quantum Machine Learning (TMLR 2025)
+  securely computes polynomial, RBF and Laplacian kernels on data distributed
+  across parties, using quantum feature maps. This repository is the official
+  code for the paper.
+authors:
+  - family-names: Swaminathan
+    given-names: Arjhun
+    orcid: "https://orcid.org/0009-0004-3223-4538"
+  - family-names: Akgün
+    given-names: Mete
+version: v1.0
+date-released: 2025-04-08
+doi: 10.5281/zenodo.18743937
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18743936
+    description: "Zenodo concept DOI, all versions of the code"
+  - type: doi
+    value: 10.5281/zenodo.18743937
+    description: "Zenodo version DOI, v1.0"
+  - type: url
+    value: "https://openreview.net/forum?id=3jdI0aEW3k"
+    description: "The published paper (TMLR 2025, OpenReview)"
+repository-code: "https://github.com/mdppml/distributed-secure-kernel-based-QML"
+url: "https://openreview.net/forum?id=3jdI0aEW3k"
+license: MIT
+keywords:
+  - quantum machine learning
+  - kernel methods
+  - secure computation
+  - quantum teleportation
+  - distributed learning
+  - quantum feature maps
+  - Qiskit
+preferred-citation:
+  type: article
+  title: "Distributed and Secure Kernel-Based Quantum Machine Learning"
+  authors:
+    - family-names: Swaminathan
+      given-names: Arjhun
+      orcid: "https://orcid.org/0009-0004-3223-4538"
+    - family-names: Akgün
+      given-names: Mete
+  journal: "Transactions on Machine Learning Research"
+  issn: "2835-8856"
+  year: 2025
+  month: 4
+  url: "https://openreview.net/forum?id=3jdI0aEW3k"
+  repository-code: "https://github.com/mdppml/distributed-secure-kernel-based-QML"
+  identifiers:
+    - type: other
+      value: "arXiv:2408.10265"
+      description: "arXiv preprint, https://arxiv.org/abs/2408.10265"

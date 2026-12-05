@@ -1,6 +1,13 @@
 # Distributed and Secure Kernel-Based Quantum Machine Learning
 
-This repository contains the implementation of the algorithms presented in the paper titled **["Distributed and Secure Kernel-Based Quantum Machine Learning"](https://openreview.net/forum?id=3jdI0aEW3k)**. It provides all the necessary code to reproduce the experiments described in the paper, including dataset loading, centralized and distributed computations, and experiment results.
+Official code for **[Distributed and Secure Kernel-Based Quantum Machine Learning](https://openreview.net/forum?id=3jdI0aEW3k)** (preprint: [arXiv 2408.10265](https://arxiv.org/abs/2408.10265)), by Arjhun Swaminathan and Mete Akgün, published in Transactions on Machine Learning Research (TMLR), April 2025, ISSN 2835-8856. Distributed and Secure Kernel-Based Quantum Machine Learning (TMLR 2025) securely computes polynomial, RBF and Laplacian kernels on data distributed across parties, using quantum feature maps. The protocol uses quantum teleportation for secure and distributed kernel learning, and the experiments run on IBM's Qiskit Aer simulator with several public datasets. This repository holds the code to reproduce them: dataset loading, the centralized and distributed computations, and the experiment results.
+
+| | |
+|---|---|
+| Paper (TMLR, OpenReview) | https://openreview.net/forum?id=3jdI0aEW3k |
+| Preprint (arXiv) | https://arxiv.org/abs/2408.10265 |
+| Code archive, all versions (Zenodo concept DOI) | https://doi.org/10.5281/zenodo.18743936 |
+| Code archive, v1.0 (Zenodo version DOI) | https://doi.org/10.5281/zenodo.18743937 |
 
 ## Repository Structure
 
@@ -15,7 +22,6 @@ This repository contains the implementation of the algorithms presented in the p
 
 ## Citation
 
-Please consider citing our work if it is beneficial to your research. 
 - **Paper**
 ```bibtex
 @article{
@@ -29,11 +35,11 @@ url={https://openreview.net/forum?id=3jdI0aEW3k},
 note={}
 }
 ```
-- **Code**
+- **Code, v1.0**
 ```bibtex
 @software{Swaminathan2025QML,
   author    = {Swaminathan, A. and Akg{\"u}n, M.},
-  title     = {Distributed and Secure Kernel-Based Quantum Machine Learning - code},
+  title     = {Distributed and Secure Kernel-Based Quantum Machine Learning, code},
   version = {v1.0},
   year      = {2025},
   publisher = {Zenodo},
@@ -41,6 +47,8 @@ note={}
   url       = {https://doi.org/10.5281/zenodo.18743937}
 }
 ```
+
+A `CITATION.cff` file in this repository gives the paper reference in machine-readable form.
 
 ## License
 
